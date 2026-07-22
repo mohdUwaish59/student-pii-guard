@@ -236,7 +236,7 @@ def main() -> None:
         args=train_args,
         train_dataset=train_ds,
         eval_dataset=val_ds,
-        tokenizer=tokenizer,
+        processing_class=tokenizer,
         data_collator=DataCollatorForTokenClassification(tokenizer),
         compute_metrics=_make_compute_metrics(id2label),
         callbacks=[EarlyStoppingCallback(
