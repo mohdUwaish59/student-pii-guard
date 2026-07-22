@@ -1,0 +1,70 @@
+{
+  "system": "presidio",
+  "n_eval_docs": 681,
+  "overall": {
+    "f_beta": 0.683,
+    "precision": 0.1309,
+    "recall": 0.8215,
+    "tp": 244,
+    "fp": 1620,
+    "fn": 53
+  },
+  "per_type": {
+    "EMAIL": {
+      "f_beta": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0
+    },
+    "ID_NUM": {
+      "f_beta": 0.6812,
+      "precision": 0.1111,
+      "recall": 0.8571,
+      "tp": 6,
+      "fp": 48,
+      "fn": 1
+    },
+    "NAME_STUDENT": {
+      "f_beta": 0.769,
+      "precision": 0.2224,
+      "recall": 0.8528,
+      "tp": 226,
+      "fp": 790,
+      "fn": 39
+    },
+    "PHONE_NUM": {
+      "f_beta": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0,
+      "fp": 6,
+      "fn": 0
+    },
+    "STREET_ADDRESS": {
+      "f_beta": 0.0328,
+      "precision": 0.0019,
+      "recall": 0.0909,
+      "tp": 1,
+      "fp": 517,
+      "fn": 10
+    },
+    "URL_PERSONAL": {
+      "f_beta": 0.4464,
+      "precision": 0.0301,
+      "recall": 1.0,
+      "tp": 8,
+      "fp": 258,
+      "fn": 0
+    },
+    "USERNAME": {
+      "f_beta": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    }
+  }
+}

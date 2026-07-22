@@ -1,0 +1,50 @@
+# PII entity types and BIO label mapping for the PIILO competition schema.
+# This file is the authoritative label definition for the whole project.
+# CLAUDE.md §1: check this file before any operation that touches split boundaries.
+
+entity_types:
+  - NAME_STUDENT
+  - EMAIL
+  - USERNAME
+  - ID_NUM
+  - PHONE_NUM
+  - URL_PERSONAL
+  - STREET_ADDRESS
+
+# Integer IDs used by AutoModelForTokenClassification and the eval harness.
+# O always = 0; B/I pairs are grouped by entity type.
+id2label:
+  0: "O"
+  1: "B-NAME_STUDENT"
+  2: "I-NAME_STUDENT"
+  3: "B-EMAIL"
+  4: "I-EMAIL"
+  5: "B-USERNAME"
+  6: "I-USERNAME"
+  7: "B-ID_NUM"
+  8: "I-ID_NUM"
+  9: "B-PHONE_NUM"
+  10: "I-PHONE_NUM"
+  11: "B-URL_PERSONAL"
+  12: "I-URL_PERSONAL"
+  13: "B-STREET_ADDRESS"
+  14: "I-STREET_ADDRESS"
+
+label2id:
+  "O": 0
+  "B-NAME_STUDENT": 1
+  "I-NAME_STUDENT": 2
+  "B-EMAIL": 3
+  "I-EMAIL": 4
+  "B-USERNAME": 5
+  "I-USERNAME": 6
+  "B-ID_NUM": 7
+  "I-ID_NUM": 8
+  "B-PHONE_NUM": 9
+  "I-PHONE_NUM": 10
+  "B-URL_PERSONAL": 11
+  "I-URL_PERSONAL": 12
+  "B-STREET_ADDRESS": 13
+  "I-STREET_ADDRESS": 14
+
+num_labels: 15

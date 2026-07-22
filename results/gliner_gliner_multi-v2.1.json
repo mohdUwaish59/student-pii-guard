@@ -1,0 +1,70 @@
+{
+  "system": "gliner_gliner_multi-v2.1",
+  "n_eval_docs": 681,
+  "overall": {
+    "f_beta": 0.2138,
+    "precision": 0.0418,
+    "recall": 0.2559,
+    "tp": 76,
+    "fp": 1743,
+    "fn": 221
+  },
+  "per_type": {
+    "EMAIL": {
+      "f_beta": 0.2321,
+      "precision": 0.0833,
+      "recall": 0.25,
+      "tp": 1,
+      "fp": 11,
+      "fn": 3
+    },
+    "ID_NUM": {
+      "f_beta": 0.3881,
+      "precision": 0.1154,
+      "recall": 0.4286,
+      "tp": 3,
+      "fp": 23,
+      "fn": 4
+    },
+    "NAME_STUDENT": {
+      "f_beta": 0.2333,
+      "precision": 0.0515,
+      "recall": 0.2717,
+      "tp": 72,
+      "fp": 1327,
+      "fn": 193
+    },
+    "PHONE_NUM": {
+      "f_beta": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0,
+      "fp": 15,
+      "fn": 0
+    },
+    "STREET_ADDRESS": {
+      "f_beta": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 11
+    },
+    "URL_PERSONAL": {
+      "f_beta": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0,
+      "fp": 13,
+      "fn": 8
+    },
+    "USERNAME": {
+      "f_beta": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0,
+      "fp": 354,
+      "fn": 2
+    }
+  }
+}
