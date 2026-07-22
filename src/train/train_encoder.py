@@ -168,6 +168,7 @@ def main() -> None:
     if args.mlflow_uri:
         os.environ["MLFLOW_TRACKING_URI"] = args.mlflow_uri
     os.environ.setdefault("MLFLOW_EXPERIMENT_NAME", "pii-encoder-ft")
+    os.environ.setdefault("MLFLOW_ALLOW_FILE_STORE", "true")
 
     # Label maps — authoritative source: configs/label_map.yaml
     lmap     = yaml.safe_load((ROOT / "configs" / "label_map.yaml").read_text())
